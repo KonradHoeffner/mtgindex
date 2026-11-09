@@ -72768,7 +72768,7 @@ var mtgindex =
     "toughness": "3"
   },
   "Commander Spock": {
-    "img": "https://cards.scryfall.io/large/front/f/4/f496fdd1-fb95-4294-88de-336068400861.jpg?1793366356",
+    "img": "https://cards.scryfall.io/large/front/f/4/f496fdd1-fb95-4294-88de-336068400861.jpg?1793961068",
     "date": "2026-11-13",
     "colors": [
       "G",
@@ -213129,7 +213129,7 @@ var mtgindex =
     ]
   },
   "Kirk, Commanding Officer": {
-    "img": "https://cards.scryfall.io/large/front/8/4/84f6d529-33f7-4bdf-8ee0-43f5c4e8de6a.jpg?1792508706",
+    "img": "https://cards.scryfall.io/large/front/f/d/fdb533f7-a411-4505-978f-0f2e0838b96e.jpg?1793961010",
     "date": "2026-11-13",
     "colors": [
       "R",
@@ -239789,7 +239789,7 @@ var mtgindex =
     "toughness": "*"
   },
   "Marooned": {
-    "img": "https://cards.scryfall.io/large/front/0/8/0820a78e-e392-423c-9d62-ddfda5cb3f03.jpg?1785981422",
+    "img": "https://cards.scryfall.io/large/front/0/8/0820a78e-e392-423c-9d62-ddfda5cb3f03.jpg?1793716333",
     "date": "2026-11-13",
     "colors": [
       "U"
@@ -253098,7 +253098,7 @@ var mtgindex =
     "toughness": "1"
   },
   "Molecular Modifier": {
-    "img": "https://cards.scryfall.io/large/front/7/b/7b80b9c9-a871-4c04-b8be-feb81a900591.jpg?1793408221",
+    "img": "https://cards.scryfall.io/large/front/7/b/7b80b9c9-a871-4c04-b8be-feb81a900591.jpg?1794100862",
     "date": "2025-08-01",
     "colors": [
       "R"
@@ -336241,7 +336241,7 @@ var mtgindex =
     "color_identity": []
   },
   "Scotty, Miracle Worker": {
-    "img": "https://cards.scryfall.io/large/front/d/9/d97123d6-8420-4400-8d6c-a3ed5c84ad5d.jpg?1793013112",
+    "img": "https://cards.scryfall.io/large/front/d/b/db7418be-4881-4781-9b41-ea90f59aee8a.jpg?1793960895",
     "date": "2026-11-13",
     "colors": [
       "U"
@@ -349063,7 +349063,7 @@ var mtgindex =
     ]
   },
   "Shorecomber Crab": {
-    "img": "https://cards.scryfall.io/large/front/d/0/d0d899e1-bded-4e16-8ecc-cc07784af4bb.jpg?1789357307",
+    "img": "https://cards.scryfall.io/large/front/d/0/d0d899e1-bded-4e16-8ecc-cc07784af4bb.jpg?1793801252",
     "date": "2018-07-14",
     "colors": [
       "U"
@@ -378349,7 +378349,7 @@ var mtgindex =
     "color_identity": []
   },
   "Storied Veteran": {
-    "img": "https://cards.scryfall.io/large/front/c/1/c1b5426e-9ba1-40c0-9954-2fc00da8e04f.jpg?1792753928",
+    "img": "https://cards.scryfall.io/large/front/3/b/3b80995c-8e9a-4a9c-8854-59439a58166f.jpg?1792753937",
     "date": "2026-11-13",
     "colors": [
       "B"
@@ -398576,7 +398576,7 @@ var mtgindex =
     ]
   },
   "The Borg Queen": {
-    "img": "https://cards.scryfall.io/large/front/e/5/e5142756-4148-4205-9122-87cffb0d3341.jpg?1793366363",
+    "img": "https://cards.scryfall.io/large/front/e/5/e5142756-4148-4205-9122-87cffb0d3341.jpg?1793961061",
     "date": "2026-11-13",
     "colors": [
       "B",
@@ -446284,7 +446284,7 @@ var mtgindex =
     "toughness": "2"
   },
   "Werewolf Pack Leader": {
-    "img": "https://cards.scryfall.io/large/front/e/8/e88e6b39-bb4d-4d69-8007-d42f31bcbc29.jpg?1783926452",
+    "img": "https://cards.scryfall.io/large/front/e/8/e88e6b39-bb4d-4d69-8007-d42f31bcbc29.jpg?1793963437",
     "date": "2021-07-23",
     "colors": [
       "G"
@@ -450164,7 +450164,7 @@ var mtgindex =
     "toughness": "2"
   },
   "Winds of Abandon": {
-    "img": "https://cards.scryfall.io/large/front/3/b/3bb17913-fe4d-4acd-9b75-71f5a90f898b.jpg?1783933150",
+    "img": "https://cards.scryfall.io/large/front/9/e/9e4fb93f-0fcb-4053-ab55-7334a417427c.jpg?1793802054",
     "date": "2019-06-14",
     "colors": [
       "W"
