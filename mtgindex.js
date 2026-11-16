@@ -1502,6 +1502,15 @@ var mtgindex =
     "power": "1",
     "toughness": "1"
   },
+  "Abyssal Lotus": {
+    "img": "https://cards.scryfall.io/large/front/b/9/b99770b9-659f-4fc9-8889-4c66e1b80ad8.jpg?1794579763",
+    "date": "2027-02-05",
+    "colors": [],
+    "mana_cost": "{0}",
+    "cmc": 0,
+    "type_line": "Artifact",
+    "color_identity": []
+  },
   "Abyssal Nightstalker": {
     "img": "https://cards.scryfall.io/large/front/0/b/0b688039-7441-490b-ad06-8a72086c4023.jpg?1783946481",
     "date": "1998-06-24",
@@ -8767,7 +8776,7 @@ var mtgindex =
     ]
   },
   "All Good Things...": {
-    "img": "https://cards.scryfall.io/large/front/f/e/fe5dda31-159c-49c7-962e-a04b771256ea.jpg?1792753779",
+    "img": "https://cards.scryfall.io/large/front/f/e/fe5dda31-159c-49c7-962e-a04b771256ea.jpg?1794221889",
     "date": "2026-11-13",
     "colors": [
       "G",
@@ -26995,7 +27004,7 @@ var mtgindex =
     "toughness": "2"
   },
   "B'Elanna Torres, Scrapper": {
-    "img": "https://cards.scryfall.io/large/front/c/c/cc2287da-495a-4b48-9e4f-43792d3bccbb.jpg?1793111764",
+    "img": "https://cards.scryfall.io/large/front/c/c/cc2287da-495a-4b48-9e4f-43792d3bccbb.jpg?1794242772",
     "date": "2026-11-13",
     "colors": [
       "R",
@@ -31712,7 +31721,7 @@ var mtgindex =
     ]
   },
   "Battle of Wolf 359": {
-    "img": "https://cards.scryfall.io/large/front/f/f/ffbf8948-e427-466d-8216-18025fb2bb6a.jpg?1793020964",
+    "img": "https://cards.scryfall.io/large/front/f/f/ffbf8948-e427-466d-8216-18025fb2bb6a.jpg?1794299962",
     "date": "2026-11-13",
     "colors": [
       "B"
@@ -31783,11 +31792,19 @@ var mtgindex =
     "toughness": "2"
   },
   "Battle-Scarred Survivalist": {
-    "img": "https://cards.scryfall.io/large/back/f/5/f5a9027d-e290-438a-a728-5fd3ead18c25.jpg?1793365485",
+    "img": "https://cards.scryfall.io/large/front/c/5/c567253e-a2ee-45de-b3c6-3aeafbf8237b.jpg?1785981454",
     "date": "2026-11-13",
-    "cmc": 0,
-    "type_line": "Card // Card",
-    "color_identity": []
+    "colors": [
+      "B"
+    ],
+    "mana_cost": "{1}{B}",
+    "cmc": 2,
+    "type_line": "Creature — Klingon Scout",
+    "color_identity": [
+      "B"
+    ],
+    "power": "1",
+    "toughness": "1"
   },
   "Battlefield Butcher": {
     "img": "https://cards.scryfall.io/large/front/9/0/90c47e31-d4f6-46f3-94b7-1726c4a4a8eb.jpg?1783920096",
@@ -45768,13 +45785,6 @@ var mtgindex =
       "W"
     ]
   },
-  "Borg Queen, One Who Is Many": {
-    "img": "https://cards.scryfall.io/large/back/2/6/26c03549-81fa-4e84-92d0-df94a7c3fdaa.jpg?1793365549",
-    "date": "2026-11-13",
-    "cmc": 0,
-    "type_line": "Card // Card",
-    "color_identity": []
-  },
   "Borg Queen, Perfection Manifest": {
     "img": "https://cards.scryfall.io/large/front/c/b/cb07e5e4-154e-4ba5-85a4-ecc78f1555d2.jpg?1784036713",
     "date": "2026-11-13",
@@ -55273,6 +55283,21 @@ var mtgindex =
       "G"
     ]
   },
+  "Calmwater Mentor": {
+    "img": "https://cards.scryfall.io/large/front/b/e/beda376e-c0d4-47ba-b097-b05bc406d862.jpg?1794579753",
+    "date": "2027-02-05",
+    "colors": [
+      "W"
+    ],
+    "mana_cost": "{2}{W}{W}",
+    "cmc": 4,
+    "type_line": "Creature — Seal Monk",
+    "color_identity": [
+      "W"
+    ],
+    "power": "3",
+    "toughness": "2"
+  },
   "Caltrops": {
     "img": "https://cards.scryfall.io/large/front/a/9/a9cf74e4-31d2-4cd2-8f3a-b2141301f686.jpg?1783946057",
     "date": "1999-06-07",
@@ -56643,11 +56668,19 @@ var mtgindex =
     "toughness": "3"
   },
   "Captain Jonathan Archer": {
-    "img": "https://cards.scryfall.io/large/back/e/d/edabb71d-c4c8-4c9d-9ddb-bc92ea6b9202.jpg?1793365852",
+    "img": "https://cards.scryfall.io/large/front/a/a/aaaeeb0f-eb6f-41d6-be1f-7f8f14c4e82a.jpg?1792508934",
     "date": "2026-11-13",
-    "cmc": 0,
-    "type_line": "Card // Card",
-    "color_identity": []
+    "colors": [
+      "G"
+    ],
+    "mana_cost": "{2}{G}",
+    "cmc": 3,
+    "type_line": "Legendary Creature — Human Officer",
+    "color_identity": [
+      "G"
+    ],
+    "power": "3",
+    "toughness": "3"
   },
   "Captain Kathryn Janeway": {
     "img": "https://cards.scryfall.io/large/front/e/4/e40fe4b6-81c0-4822-9668-2dac7820dcb9.jpg?1784078601",
@@ -68781,11 +68814,21 @@ var mtgindex =
     "toughness": "2"
   },
   "Cleveland Booker, Empath": {
-    "img": "https://cards.scryfall.io/large/back/a/b/ab94fffa-cd8f-4a59-b4b2-56fe3af42220.jpg?1793366239",
+    "img": "https://cards.scryfall.io/large/front/6/b/6b2e52e2-5cb9-4360-92d6-5c0d9e435d09.jpg?1792508285",
     "date": "2026-11-13",
-    "cmc": 0,
-    "type_line": "Card // Card",
-    "color_identity": []
+    "colors": [
+      "G",
+      "R"
+    ],
+    "mana_cost": "{2}{R/G}{R/G}",
+    "cmc": 4,
+    "type_line": "Legendary Creature — Kwejian Rogue",
+    "color_identity": [
+      "G",
+      "R"
+    ],
+    "power": "2",
+    "toughness": "2"
   },
   "Clever Concealment": {
     "img": "https://cards.scryfall.io/large/front/f/b/fb2f33e3-8055-4fd1-a060-c0cacc091641.jpg?1783918145",
@@ -72787,7 +72830,7 @@ var mtgindex =
     "toughness": "5"
   },
   "Commander William Riker": {
-    "img": "https://cards.scryfall.io/large/front/2/b/2b78058a-8434-4b0a-9c69-56c9bcdda65a.jpg?1793111778",
+    "img": "https://cards.scryfall.io/large/front/2/b/2b78058a-8434-4b0a-9c69-56c9bcdda65a.jpg?1794300011",
     "date": "2026-11-13",
     "colors": [
       "R",
@@ -74514,11 +74557,17 @@ var mtgindex =
     ]
   },
   "Consider the Prime Directive": {
-    "img": "https://cards.scryfall.io/large/back/5/9/590e1c07-2720-425e-b543-dca260330c2b.jpg?1793366506",
+    "img": "https://cards.scryfall.io/large/front/4/e/4e8f75b8-cca7-4ed3-90db-bcac02e74611.jpg?1784036751",
     "date": "2026-11-13",
-    "cmc": 0,
-    "type_line": "Card // Card",
-    "color_identity": []
+    "colors": [
+      "U"
+    ],
+    "mana_cost": "{2}{U}",
+    "cmc": 3,
+    "type_line": "Instant",
+    "color_identity": [
+      "U"
+    ]
   },
   "Consider": {
     "img": "https://cards.scryfall.io/large/front/a/2/a211d505-4d40-4914-a9da-220770d6ddbc.jpg?1783925647",
@@ -88104,11 +88153,19 @@ var mtgindex =
     "toughness": "1"
   },
   "Data, Professor of Humanities": {
-    "img": "https://cards.scryfall.io/large/back/d/6/d643e96c-b321-49f6-9223-aaf680b02c1b.jpg?1793366001",
+    "img": "https://cards.scryfall.io/large/front/5/9/59eedf7b-0738-4a42-88d0-4ba7c7b73480.jpg?1793187676",
     "date": "2026-11-13",
-    "cmc": 0,
-    "type_line": "Card // Card",
-    "color_identity": []
+    "colors": [
+      "U"
+    ],
+    "mana_cost": "{3}{U}",
+    "cmc": 4,
+    "type_line": "Legendary Artifact Creature — Android Scientist",
+    "color_identity": [
+      "U"
+    ],
+    "power": "3",
+    "toughness": "4"
   },
   "Dathon and Picard at El-Adrel": {
     "img": "https://cards.scryfall.io/large/front/9/4/94e9d400-f2bb-46e7-8d41-6038ebdc6c8b.jpg?1785981571",
@@ -89504,11 +89561,17 @@ var mtgindex =
     ]
   },
   "De-evolve": {
-    "img": "https://cards.scryfall.io/large/back/c/d/cdf83462-e14d-40cb-a94a-220460f25181.jpg?1793365729",
+    "img": "https://cards.scryfall.io/large/front/8/1/81d798f1-07dd-46b1-b0b3-411280a2e257.jpg?1793101370",
     "date": "2026-11-13",
-    "cmc": 0,
-    "type_line": "Card // Card",
-    "color_identity": []
+    "colors": [
+      "B"
+    ],
+    "mana_cost": "{1}{B}",
+    "cmc": 2,
+    "type_line": "Enchantment — Aura",
+    "color_identity": [
+      "B"
+    ]
   },
   "Dead // Gone": {
     "img": "https://cards.scryfall.io/large/front/9/6/96fd8d8e-8f2a-4240-bcb7-18f73fd47bd5.jpg?1783943145",
@@ -98859,11 +98922,17 @@ var mtgindex =
     ]
   },
   "Direct Hit": {
-    "img": "https://cards.scryfall.io/large/back/f/4/f48b95b5-e339-4c2c-b0f1-22361dc0d5e2.jpg?1793365383",
+    "img": "https://cards.scryfall.io/large/front/9/7/97388288-9254-4fa8-bcae-c2e2a55ef92b.jpg?1785981126",
     "date": "2026-11-13",
-    "cmc": 0,
-    "type_line": "Card // Card",
-    "color_identity": []
+    "colors": [
+      "R"
+    ],
+    "mana_cost": "{2}{R}",
+    "cmc": 3,
+    "type_line": "Sorcery",
+    "color_identity": [
+      "R"
+    ]
   },
   "Director Nick Fury": {
     "img": "https://cards.scryfall.io/large/front/9/a/9a19d4ec-399a-4371-acc3-0956dd4dcb84.jpg?1783903269",
@@ -103769,11 +103838,19 @@ var mtgindex =
     "toughness": "3"
   },
   "Dr. Leonard \"Bones\" McCoy": {
-    "img": "https://cards.scryfall.io/large/back/e/c/ec128b81-e9f9-4c4b-bfda-1d24e7b03aef.jpg?1793366541",
+    "img": "https://cards.scryfall.io/large/front/d/b/dba2e690-8b55-4c0d-b7d7-747f4b9b382c.jpg?1793188097",
     "date": "2026-11-13",
-    "cmc": 0,
-    "type_line": "Card // Card",
-    "color_identity": []
+    "colors": [
+      "G"
+    ],
+    "mana_cost": "{1}{G}{G}",
+    "cmc": 3,
+    "type_line": "Legendary Creature — Human Doctor",
+    "color_identity": [
+      "G"
+    ],
+    "power": "3",
+    "toughness": "2"
   },
   "Dr. Madison Li": {
     "img": "https://cards.scryfall.io/large/front/c/8/c8b582ba-5216-48d7-9306-5c717e81c9b8.jpg?1783912230",
@@ -115433,11 +115510,19 @@ var mtgindex =
     "toughness": "6"
   },
   "Elim Garak, Simple Tailor": {
-    "img": "https://cards.scryfall.io/large/back/f/1/f181502d-ff52-4fec-94d0-fb71b219ce94.jpg?1793366208",
+    "img": "https://cards.scryfall.io/large/front/2/c/2c881def-1b77-42ed-9fdc-45f0ebbf843d.jpg?1792668613",
     "date": "2026-11-13",
-    "cmc": 0,
-    "type_line": "Card // Card",
-    "color_identity": []
+    "colors": [
+      "B"
+    ],
+    "mana_cost": "{2}{B}",
+    "cmc": 3,
+    "type_line": "Legendary Creature — Cardassian Rogue",
+    "color_identity": [
+      "B"
+    ],
+    "power": "3",
+    "toughness": "3"
   },
   "Eliminate the Competition": {
     "img": "https://cards.scryfall.io/large/front/3/b/3bf09460-2e54-4434-ab03-95eef77265dc.jpg?1783937209",
@@ -162407,7 +162492,7 @@ var mtgindex =
     ]
   },
   "God Pack Celebration Card": {
-    "img": "https://cards.scryfall.io/large/front/f/9/f9fc7b5e-a4d9-48f1-af5d-ebc6ebc4aa70.jpg?1791257897",
+    "img": "https://cards.scryfall.io/large/front/f/9/f9fc7b5e-a4d9-48f1-af5d-ebc6ebc4aa70.jpg?1794599915",
     "date": "2027-02-05",
     "colors": [],
     "mana_cost": "",
@@ -164071,6 +164156,23 @@ var mtgindex =
     ],
     "power": "3",
     "toughness": "2"
+  },
+  "Goramou the Coral-Taken": {
+    "img": "https://cards.scryfall.io/large/front/8/5/85960e36-fe7b-4ec2-8e97-bcb41966a3f7.jpg?1794579727",
+    "date": "2027-02-05",
+    "colors": [
+      "G",
+      "R"
+    ],
+    "mana_cost": "{1}{R}{G}",
+    "cmc": 3,
+    "type_line": "Legendary Creature — Shark",
+    "color_identity": [
+      "G",
+      "R"
+    ],
+    "power": "3",
+    "toughness": "4"
   },
   "Gorbag of Minas Morgul": {
     "img": "https://cards.scryfall.io/large/front/5/8/58aafdb6-1c8c-4fc4-a52e-3e601be7fb0c.jpg?1783916304",
@@ -194483,11 +194585,17 @@ var mtgindex =
     ]
   },
   "Infinite Diversity": {
-    "img": "https://cards.scryfall.io/large/back/e/e/ee1c1cd0-0ff1-4527-ada0-34230df6683d.jpg?1793366093",
+    "img": "https://cards.scryfall.io/large/front/8/8/886ab3a2-94ba-4160-9e4f-72f5568253f2.jpg?1793274362",
     "date": "2026-11-13",
-    "cmc": 0,
-    "type_line": "Card // Card",
-    "color_identity": []
+    "colors": [
+      "R"
+    ],
+    "mana_cost": "{7}{R}{R}",
+    "cmc": 9,
+    "type_line": "Sorcery",
+    "color_identity": [
+      "R"
+    ]
   },
   "Infinite Guideline Station": {
     "img": "https://cards.scryfall.io/large/front/5/6/5688894a-bbec-476b-ae2e-94000be258d0.jpg?1783905926",
@@ -211438,13 +211546,6 @@ var mtgindex =
     "power": "5",
     "toughness": "4"
   },
-  "Khan, Engineered Evil": {
-    "img": "https://cards.scryfall.io/large/back/7/8/78803fff-8d22-40fe-8da8-a9a584b83664.jpg?1793366233",
-    "date": "2026-11-13",
-    "cmc": 0,
-    "type_line": "Card // Card",
-    "color_identity": []
-  },
   "Khan, Vengeful Heart": {
     "img": "https://cards.scryfall.io/large/front/a/6/a6f47b34-02fb-41d2-978a-a6d0a47ee8ba.jpg?1792551016",
     "date": "2026-11-13",
@@ -214283,13 +214384,6 @@ var mtgindex =
     ],
     "power": "5",
     "toughness": "5"
-  },
-  "Klingon Warrior Token": {
-    "img": "https://cards.scryfall.io/large/back/c/7/c76bada6-60b7-4a29-805c-aca554ceec1d.jpg?1793366490",
-    "date": "2026-11-13",
-    "cmc": 0,
-    "type_line": "Card // Card",
-    "color_identity": []
   },
   "Klothys's Design": {
     "img": "https://cards.scryfall.io/large/front/b/1/b1b6b7a7-0ac8-470a-949b-4779ded95359.jpg?1783931537",
@@ -219169,11 +219263,19 @@ var mtgindex =
     "toughness": "4"
   },
   "La Forge, Thoughtful as Ever": {
-    "img": "https://cards.scryfall.io/large/back/0/c/0ce11ebd-2359-4fa9-b9ce-70ba092e9ae3.jpg?1793365384",
+    "img": "https://cards.scryfall.io/large/front/0/9/09ee57fa-c301-4278-9db6-8d6ebab7ce38.jpg?1793187674",
     "date": "2026-11-13",
-    "cmc": 0,
-    "type_line": "Card // Card",
-    "color_identity": []
+    "colors": [
+      "U"
+    ],
+    "mana_cost": "{3}{U}",
+    "cmc": 4,
+    "type_line": "Legendary Creature — Human Artificer",
+    "color_identity": [
+      "U"
+    ],
+    "power": "2",
+    "toughness": "4"
   },
   "La'An Noonien-Singh, Security": {
     "img": "https://cards.scryfall.io/large/front/a/f/afe08bef-b184-4b91-8d69-0101e183c3ff.jpg?1785981540",
@@ -242580,7 +242682,7 @@ var mtgindex =
     "toughness": "4"
   },
   "McCoy, Not a Bricklayer": {
-    "img": "https://cards.scryfall.io/large/front/b/1/b19d93bc-dfa9-466c-9ebb-44e28ac3d8ff.jpg?1793281264",
+    "img": "https://cards.scryfall.io/large/front/b/1/b19d93bc-dfa9-466c-9ebb-44e28ac3d8ff.jpg?1794300023",
     "date": "2026-11-13",
     "colors": [
       "G",
@@ -249868,7 +249970,7 @@ var mtgindex =
     ]
   },
   "Mirrodin Besieged": {
-    "img": "https://cards.scryfall.io/large/front/d/8/d8423d8d-744a-4bbe-a853-8ad756451bdb.jpg?1783933143",
+    "img": "https://cards.scryfall.io/large/front/d/8/d8423d8d-744a-4bbe-a853-8ad756451bdb.jpg?1794586170",
     "date": "2019-06-14",
     "colors": [
       "U"
@@ -275530,11 +275632,17 @@ var mtgindex =
     "toughness": "2"
   },
   "Open Communications": {
-    "img": "https://cards.scryfall.io/large/back/c/e/ce19a1c0-dca1-4d54-94f9-2e2ba54201e6.jpg?1793365517",
+    "img": "https://cards.scryfall.io/large/front/8/e/8eeec269-13f0-4923-9f13-e995acd73e00.jpg?1786396013",
     "date": "2026-11-13",
-    "cmc": 0,
-    "type_line": "Card // Card",
-    "color_identity": []
+    "colors": [
+      "U"
+    ],
+    "mana_cost": "{U}",
+    "cmc": 1,
+    "type_line": "Sorcery",
+    "color_identity": [
+      "U"
+    ]
   },
   "Open Fire": {
     "img": "https://cards.scryfall.io/large/front/4/4/448f9fb5-ffb5-4325-9f81-ce8782e5f9e9.jpg?1783936023",
@@ -286524,7 +286632,7 @@ var mtgindex =
     "toughness": "7"
   },
   "Phenomenon Investigators": {
-    "img": "https://cards.scryfall.io/large/front/5/7/57195155-6bdf-43c3-9f2e-11c31aef6b9c.jpg?1783909653",
+    "img": "https://cards.scryfall.io/large/front/5/7/57195155-6bdf-43c3-9f2e-11c31aef6b9c.jpg?1794587813",
     "date": "2024-09-27",
     "colors": [
       "B",
@@ -292309,13 +292417,6 @@ var mtgindex =
     "color_identity": [
       "U"
     ]
-  },
-  "Porthos Token": {
-    "img": "https://cards.scryfall.io/large/back/c/f/cfee947d-7d3f-4f97-b40a-d394a16f9f7a.jpg?1793365693",
-    "date": "2026-11-13",
-    "cmc": 0,
-    "type_line": "Card // Card",
-    "color_identity": []
   },
   "Portrait of Michiko": {
     "img": "https://cards.scryfall.io/large/back/7/4/74f12c23-5c15-4ae6-8f4d-c5e6c1878817.jpg?1783923921",
@@ -319366,6 +319467,15 @@ var mtgindex =
     "type_line": "Artifact — Equipment",
     "color_identity": []
   },
+  "Ring of Unity": {
+    "img": "https://cards.scryfall.io/large/front/d/a/da2bb2a0-ac29-4432-9731-e72d866b9430.jpg?1794627254",
+    "date": "2027-02-05",
+    "colors": [],
+    "mana_cost": "{7}",
+    "cmc": 7,
+    "type_line": "Artifact",
+    "color_identity": []
+  },
   "Ring of Valkas": {
     "img": "https://cards.scryfall.io/large/front/5/4/546e9fc1-03ff-4ae5-9488-51bf2e627486.jpg?1783940459",
     "date": "2012-07-13",
@@ -329716,6 +329826,21 @@ var mtgindex =
     "power": "2",
     "toughness": "4"
   },
+  "Salinae, the Ocean Mother": {
+    "img": "https://cards.scryfall.io/large/front/c/c/cc535d3e-3513-489f-84d5-ca6c5f3baa96.jpg?1794579809",
+    "date": "2027-02-05",
+    "colors": [
+      "U"
+    ],
+    "mana_cost": "{6}{U}{U}",
+    "cmc": 8,
+    "type_line": "Legendary Creature — Whale God",
+    "color_identity": [
+      "U"
+    ],
+    "power": "5",
+    "toughness": "7"
+  },
   "Salivating Gremlins": {
     "img": "https://cards.scryfall.io/large/front/b/1/b1e0187a-438f-407c-a0ef-f62517c44994.jpg?1783937188",
     "date": "2016-09-30",
@@ -336234,11 +336359,19 @@ var mtgindex =
     "toughness": "3"
   },
   "Scotty, Chief Engineer": {
-    "img": "https://cards.scryfall.io/large/back/a/a/aa1d1071-522e-4639-a55c-ef777da49e47.jpg?1793366040",
+    "img": "https://cards.scryfall.io/large/front/a/0/a09834eb-948d-41cf-b79d-f857df6fb853.jpg?1793187648",
     "date": "2026-11-13",
-    "cmc": 0,
-    "type_line": "Card // Card",
-    "color_identity": []
+    "colors": [
+      "U"
+    ],
+    "mana_cost": "{3}{U}",
+    "cmc": 4,
+    "type_line": "Legendary Creature — Human Artificer",
+    "color_identity": [
+      "U"
+    ],
+    "power": "3",
+    "toughness": "4"
   },
   "Scotty, Miracle Worker": {
     "img": "https://cards.scryfall.io/large/front/d/b/db7418be-4881-4781-9b41-ea90f59aee8a.jpg?1793960895",
@@ -341826,7 +341959,7 @@ var mtgindex =
     ]
   },
   "Sengir Autocrat": {
-    "img": "https://cards.scryfall.io/large/front/0/d/0d16e024-7865-43d0-8cd8-8933ef741d05.jpg?1783947289",
+    "img": "https://cards.scryfall.io/large/front/0/d/0d16e024-7865-43d0-8cd8-8933ef741d05.jpg?1794569432",
     "date": "1995-10-01",
     "colors": [
       "B"
@@ -347967,6 +348100,18 @@ var mtgindex =
     ],
     "power": "1",
     "toughness": "3"
+  },
+  "Shimmering Citadel": {
+    "img": "https://cards.scryfall.io/large/front/a/6/a6f3aefe-2022-4e0b-b511-d05775a33ac6.jpg?1794579784",
+    "date": "2027-02-05",
+    "colors": [],
+    "mana_cost": "",
+    "cmc": 0,
+    "type_line": "Land",
+    "color_identity": [
+      "U",
+      "W"
+    ]
   },
   "Shimmering Efreet": {
     "img": "https://cards.scryfall.io/large/front/2/3/23c5704f-5856-4422-9d82-14558dbe1434.jpg?1783946998",
@@ -358098,7 +358243,7 @@ var mtgindex =
     ]
   },
   "Slagwurm Armor": {
-    "img": "https://cards.scryfall.io/large/front/6/8/684a6e3f-909a-4ca0-a6aa-7354b9476df2.jpg?1783944504",
+    "img": "https://cards.scryfall.io/large/front/6/8/684a6e3f-909a-4ca0-a6aa-7354b9476df2.jpg?1794342113",
     "date": "2003-10-02",
     "colors": [],
     "mana_cost": "{1}",
@@ -366115,11 +366260,15 @@ var mtgindex =
     "toughness": "1"
   },
   "Spatial Anomaly": {
-    "img": "https://cards.scryfall.io/large/back/c/4/c4954c50-53b9-4a62-98df-0bd29c85e70f.jpg?1793365459",
+    "img": "https://cards.scryfall.io/large/front/2/f/2f683f37-4291-410d-b179-ed6139c06877.jpg?1793108360",
     "date": "2026-11-13",
+    "colors": [],
+    "mana_cost": "",
     "cmc": 0,
-    "type_line": "Card // Card",
-    "color_identity": []
+    "type_line": "Land",
+    "color_identity": [
+      "R"
+    ]
   },
   "Spatial Binding": {
     "img": "https://cards.scryfall.io/large/front/1/7/176d625f-1410-4ad6-a279-9a184fac6507.jpg?1783947047",
@@ -371382,11 +371531,21 @@ var mtgindex =
     ]
   },
   "Spock, Always Your Friend": {
-    "img": "https://cards.scryfall.io/large/back/2/4/245fb8da-364f-4b3a-98f8-062d0a067f26.jpg?1793365806",
+    "img": "https://cards.scryfall.io/large/front/1/b/1be731d5-8b21-4883-91c0-dd9070b1eadd.jpg?1792508391",
     "date": "2026-11-13",
-    "cmc": 0,
-    "type_line": "Card // Card",
-    "color_identity": []
+    "colors": [
+      "R",
+      "U"
+    ],
+    "mana_cost": "{U}{R}",
+    "cmc": 2,
+    "type_line": "Legendary Creature — Vulcan Human Scientist",
+    "color_identity": [
+      "R",
+      "U"
+    ],
+    "power": "2",
+    "toughness": "2"
   },
   "Spock, Logical Choice": {
     "img": "https://cards.scryfall.io/large/front/5/a/5a741052-e92d-4e9c-8cfa-3b5ed1f432f5.jpg?1784065332",
@@ -371403,19 +371562,20 @@ var mtgindex =
     "power": "3",
     "toughness": "5"
   },
-  "Spock, Mirror Malefactor": {
-    "img": "https://cards.scryfall.io/large/back/e/a/ea190549-6655-4746-b0c9-968344776937.jpg?1793365420",
-    "date": "2026-11-13",
-    "cmc": 0,
-    "type_line": "Card // Card",
-    "color_identity": []
-  },
   "Spock, Voice of Reason": {
-    "img": "https://cards.scryfall.io/large/back/a/2/a2f66bc8-d238-4b69-bcbb-3c965aafde24.jpg?1793365520",
+    "img": "https://cards.scryfall.io/large/front/9/e/9e4610a4-42ea-4de8-b46a-555d28ee519d.jpg?1793187627",
     "date": "2026-11-13",
-    "cmc": 0,
-    "type_line": "Card // Card",
-    "color_identity": []
+    "colors": [
+      "U"
+    ],
+    "mana_cost": "{2}{U}",
+    "cmc": 3,
+    "type_line": "Legendary Creature — Vulcan Human Scientist",
+    "color_identity": [
+      "U"
+    ],
+    "power": "3",
+    "toughness": "2"
   },
   "Spoils of Adventure": {
     "img": "https://cards.scryfall.io/large/front/9/b/9b3b1ef0-a653-4adb-8112-82d4822446b4.jpg?1783929318",
@@ -374138,13 +374298,6 @@ var mtgindex =
     "power": "3",
     "toughness": "3"
   },
-  "Starbase Yorktown": {
-    "img": "https://cards.scryfall.io/large/back/7/6/7637125e-0674-4eed-9d93-3b1060e23c25.jpg?1793365587",
-    "date": "2026-11-13",
-    "cmc": 0,
-    "type_line": "Card // Card",
-    "color_identity": []
-  },
   "Starbreach Whale": {
     "img": "https://cards.scryfall.io/large/front/8/a/8a1a0476-7145-4493-97e5-4fc05c85e476.jpg?1783905977",
     "date": "2025-08-01",
@@ -374667,11 +374820,15 @@ var mtgindex =
     "toughness": "5"
   },
   "Starship Enterprise": {
-    "img": "https://cards.scryfall.io/large/back/f/b/fb88a505-c407-40fb-adde-745b1573f742.jpg?1793366266",
+    "img": "https://cards.scryfall.io/large/front/f/7/f7fad2b9-0a2f-4921-85e2-54da59b4e686.jpg?1792645559",
     "date": "2026-11-13",
-    "cmc": 0,
-    "type_line": "Card // Card",
-    "color_identity": []
+    "colors": [],
+    "mana_cost": "{5}",
+    "cmc": 5,
+    "type_line": "Legendary Artifact — Spacecraft",
+    "color_identity": [],
+    "power": "4",
+    "toughness": "6"
   },
   "Starstorm": {
     "img": "https://cards.scryfall.io/large/front/b/5/b54d72ba-05ce-4299-a7c3-a9e9f126fffb.jpg?1783945047",
@@ -382598,11 +382755,19 @@ var mtgindex =
     "toughness": "5"
   },
   "Sulu, Heroic Helmsman": {
-    "img": "https://cards.scryfall.io/large/back/6/3/630f715a-a495-416b-b049-2c81b0f4c84e.jpg?1793366198",
+    "img": "https://cards.scryfall.io/large/front/2/5/250f9c29-560a-448f-92c9-4f2b6f1b2b50.jpg?1793187650",
     "date": "2026-11-13",
-    "cmc": 0,
-    "type_line": "Card // Card",
-    "color_identity": []
+    "colors": [
+      "W"
+    ],
+    "mana_cost": "{1}{W}",
+    "cmc": 2,
+    "type_line": "Legendary Creature — Human Pilot",
+    "color_identity": [
+      "W"
+    ],
+    "power": "2",
+    "toughness": "2"
   },
   "Sulu, Space Swashbuckler": {
     "img": "https://cards.scryfall.io/large/front/e/6/e62f74b8-b862-448c-bc6e-06af40252212.jpg?1793101398",
@@ -393028,6 +393193,21 @@ var mtgindex =
     "power": "5",
     "toughness": "1"
   },
+  "Tecton, Malignant Ruin": {
+    "img": "https://cards.scryfall.io/large/front/f/6/f6ed71bb-6abf-4c3f-a058-a77b2d3c1e3d.jpg?1794579829",
+    "date": "2027-02-05",
+    "colors": [
+      "B"
+    ],
+    "mana_cost": "{6}{B}{B}",
+    "cmc": 8,
+    "type_line": "Legendary Creature — Elemental Kraken",
+    "color_identity": [
+      "B"
+    ],
+    "power": "5",
+    "toughness": "5"
+  },
   "Tectonic Break": {
     "img": "https://cards.scryfall.io/large/front/9/d/9de0ee5d-10f6-4152-8416-1f2b749b439d.jpg?1783945933",
     "date": "1999-10-04",
@@ -402579,11 +402759,15 @@ var mtgindex =
     "color_identity": []
   },
   "The Unicomplex": {
-    "img": "https://cards.scryfall.io/large/back/d/f/df1f9c53-dedb-48c6-bd17-e537a213b402.jpg?1793365551",
+    "img": "https://cards.scryfall.io/large/front/7/5/751eedef-1d14-44cf-bb52-99f8ada888b9.jpg?1792508628",
     "date": "2026-11-13",
+    "colors": [],
+    "mana_cost": "",
     "cmc": 0,
-    "type_line": "Card // Card",
-    "color_identity": []
+    "type_line": "Land",
+    "color_identity": [
+      "B"
+    ]
   },
   "The Unspeakable": {
     "img": "https://cards.scryfall.io/large/front/5/2/5212bd3e-e8d8-483e-871b-29fd378f817e.jpg?1783944319",
@@ -417180,11 +417364,19 @@ var mtgindex =
     ]
   },
   "Troi, Winging It": {
-    "img": "https://cards.scryfall.io/large/back/c/9/c9512e20-0ba9-4707-85c7-37bc64051697.jpg?1793365654",
+    "img": "https://cards.scryfall.io/large/front/b/c/bc44fff5-a58d-4da9-88cf-d23414885791.jpg?1793187688",
     "date": "2026-11-13",
-    "cmc": 0,
-    "type_line": "Card // Card",
-    "color_identity": []
+    "colors": [
+      "W"
+    ],
+    "mana_cost": "{3}{W}",
+    "cmc": 4,
+    "type_line": "Legendary Creature — Betazoid Human Advisor",
+    "color_identity": [
+      "W"
+    ],
+    "power": "3",
+    "toughness": "2"
   },
   "Trokin High Guard": {
     "img": "https://cards.scryfall.io/large/front/9/c/9c2b9302-fca6-43ca-a01c-03aec51acd0d.jpg?1783946490",
@@ -421060,11 +421252,19 @@ var mtgindex =
     "toughness": "3"
   },
   "Uhura, Xenolinguist": {
-    "img": "https://cards.scryfall.io/large/back/b/8/b89febe0-c458-488f-97cf-d63303edf433.jpg?1793366173",
+    "img": "https://cards.scryfall.io/large/front/5/e/5e89c267-84af-415c-b255-7ef16102ea35.jpg?1793187635",
     "date": "2026-11-13",
-    "cmc": 0,
-    "type_line": "Card // Card",
-    "color_identity": []
+    "colors": [
+      "U"
+    ],
+    "mana_cost": "{4}{U}",
+    "cmc": 5,
+    "type_line": "Legendary Creature — Human Officer",
+    "color_identity": [
+      "U"
+    ],
+    "power": "3",
+    "toughness": "4"
   },
   "Ukkima, Stalking Shadow": {
     "img": "https://cards.scryfall.io/large/front/c/4/c44cfa67-6276-4d23-9f25-a0576bfe1d25.jpg?1783931229",
@@ -449309,11 +449509,19 @@ var mtgindex =
     ]
   },
   "Will Riker, Assuming Command": {
-    "img": "https://cards.scryfall.io/large/back/b/9/b9e782f3-0899-42ca-806e-32b649f5d289.jpg?1793365455",
+    "img": "https://cards.scryfall.io/large/front/6/b/6b1c20ba-df95-4a22-9646-df907c5700f8.jpg?1785981006",
     "date": "2026-11-13",
-    "cmc": 0,
-    "type_line": "Card // Card",
-    "color_identity": []
+    "colors": [
+      "W"
+    ],
+    "mana_cost": "{4}{W}",
+    "cmc": 5,
+    "type_line": "Legendary Creature — Human Officer",
+    "color_identity": [
+      "W"
+    ],
+    "power": "4",
+    "toughness": "5"
   },
   "Will Riker, First in the Field": {
     "img": "https://cards.scryfall.io/large/front/e/8/e81e7191-a039-4b37-9dea-6b3b4ad3e572.jpg?1793013691",
@@ -453911,11 +454119,21 @@ var mtgindex =
     "toughness": "3"
   },
   "Worf, Still Not Merry": {
-    "img": "https://cards.scryfall.io/large/back/f/b/fb453318-5ada-4304-a653-bd532ed2b767.jpg?1793366340",
+    "img": "https://cards.scryfall.io/large/front/b/4/b4902c9d-0608-4a77-bfee-48703bc25c70.jpg?1793187661",
     "date": "2026-11-13",
-    "cmc": 0,
-    "type_line": "Card // Card",
-    "color_identity": []
+    "colors": [
+      "R",
+      "W"
+    ],
+    "mana_cost": "{3}{R}{W}",
+    "cmc": 5,
+    "type_line": "Legendary Creature — Klingon Warrior Officer",
+    "color_identity": [
+      "R",
+      "W"
+    ],
+    "power": "5",
+    "toughness": "5"
   },
   "Workhorse": {
     "img": "https://cards.scryfall.io/large/front/c/2/c2571ff7-0287-4ba2-8365-5ff08de641a2.jpg?1783946497",
@@ -458703,7 +458921,7 @@ var mtgindex =
     "toughness": "4"
   },
   "Zefram Cochrane, Warp Pioneer": {
-    "img": "https://cards.scryfall.io/large/front/4/3/43ce2e91-9dce-4e86-a4b8-8d21e4e368ea.jpg?1793013553",
+    "img": "https://cards.scryfall.io/large/front/4/3/43ce2e91-9dce-4e86-a4b8-8d21e4e368ea.jpg?1794222434",
     "date": "2026-11-13",
     "colors": [
       "U"
