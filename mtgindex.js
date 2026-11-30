@@ -27042,7 +27042,7 @@ var mtgindex =
     "toughness": "2"
   },
   "B'Elanna Torres, Scrapper": {
-    "img": "https://cards.scryfall.io/large/front/c/c/cc2287da-495a-4b48-9e4f-43792d3bccbb.jpg?1794242772",
+    "img": "https://cards.scryfall.io/large/front/c/c/cc2287da-495a-4b48-9e4f-43792d3bccbb.jpg?1795410864",
     "date": "2026-11-13",
     "colors": [
       "R",
@@ -30104,25 +30104,6 @@ var mtgindex =
     ],
     "power": "2",
     "toughness": "2"
-  },
-  "Baron Vladimir Harkonnen": {
-    "img": "https://cards.scryfall.io/large/front/9/0/90923093-b29e-44d6-8e86-7e7c12dd3c92.jpg?1795004073",
-    "date": "2026-11-30",
-    "colors": [
-      "B",
-      "R",
-      "U"
-    ],
-    "mana_cost": "{3}{U}{B}{R}",
-    "cmc": 6,
-    "type_line": "Legendary Creature — Human Noble",
-    "color_identity": [
-      "B",
-      "R",
-      "U"
-    ],
-    "power": "3",
-    "toughness": "5"
   },
   "Baron, Airship Kingdom": {
     "img": "https://cards.scryfall.io/large/front/6/e/6e4bf840-802d-47d5-bffd-8ba495e19cf6.jpg?1783906552",
@@ -48444,7 +48425,7 @@ var mtgindex =
     ]
   },
   "Break Out": {
-    "img": "https://cards.scryfall.io/large/front/8/c/8c628476-0987-47d4-8d2a-cfc3977b2357.jpg?1783912863",
+    "img": "https://cards.scryfall.io/large/front/8/c/8c628476-0987-47d4-8d2a-cfc3977b2357.jpg?1795434408",
     "date": "2024-02-09",
     "colors": [
       "G",
@@ -58389,7 +58370,7 @@ var mtgindex =
     "color_identity": []
   },
   "Case File Auditor": {
-    "img": "https://cards.scryfall.io/large/front/7/0/70a52038-9d1c-4be1-8dbe-6f0ee916ba94.jpg?1783912929",
+    "img": "https://cards.scryfall.io/large/front/7/0/70a52038-9d1c-4be1-8dbe-6f0ee916ba94.jpg?1795434099",
     "date": "2024-02-09",
     "colors": [
       "W"
@@ -58456,7 +58437,7 @@ var mtgindex =
     ]
   },
   "Case of the Gorgon's Kiss": {
-    "img": "https://cards.scryfall.io/large/front/4/5/45e4c07a-3205-4193-8163-b0e63e6242a4.jpg?1783912902",
+    "img": "https://cards.scryfall.io/large/front/4/5/45e4c07a-3205-4193-8163-b0e63e6242a4.jpg?1795434363",
     "date": "2024-02-09",
     "colors": [
       "B"
@@ -63502,23 +63483,6 @@ var mtgindex =
     "color_identity": [
       "B"
     ]
-  },
-  "Chani, Blade of Sietch Tabr": {
-    "img": "https://cards.scryfall.io/large/front/6/e/6eb17c62-1ba0-4d5f-8947-ff04e09f0b84.jpg?1795004004",
-    "date": "2026-11-30",
-    "colors": [
-      "G",
-      "R"
-    ],
-    "mana_cost": "{3}{R}{G}",
-    "cmc": 5,
-    "type_line": "Legendary Creature — Human Warrior",
-    "color_identity": [
-      "G",
-      "R"
-    ],
-    "power": "3",
-    "toughness": "3"
   },
   "Channel Harm": {
     "img": "https://cards.scryfall.io/large/front/8/8/8801465e-295f-4b6b-a321-120f1b1edd0b.jpg?1783938714",
@@ -252945,23 +252909,6 @@ var mtgindex =
     "power": "7",
     "toughness": "5"
   },
-  "Mohiam, Imperial Truthsayer": {
-    "img": "https://cards.scryfall.io/large/front/5/8/589100fa-b201-417f-ade3-5ad531b2d1c5.jpg?1795020843",
-    "date": "2026-11-30",
-    "colors": [
-      "B",
-      "U"
-    ],
-    "mana_cost": "{1}{U}{B}",
-    "cmc": 3,
-    "type_line": "Legendary Creature — Human Advisor",
-    "color_identity": [
-      "B",
-      "U"
-    ],
-    "power": "1",
-    "toughness": "3"
-  },
   "Moira Brown, Guide Author": {
     "img": "https://cards.scryfall.io/large/front/f/b/fb999a58-8380-470f-8e0f-2575d089c979.jpg?1783912274",
     "date": "2024-03-08",
@@ -257468,7 +257415,7 @@ var mtgindex =
     ]
   },
   "Mu Yanling, Wind Rider": {
-    "img": "https://cards.scryfall.io/large/front/c/4/c4797dcb-507f-4219-95ff-994e2c0d251b.jpg?1783907803",
+    "img": "https://cards.scryfall.io/large/front/c/4/c4797dcb-507f-4219-95ff-994e2c0d251b.jpg?1795694968",
     "date": "2025-02-14",
     "colors": [
       "U"
@@ -257494,25 +257441,6 @@ var mtgindex =
     "color_identity": [
       "U"
     ]
-  },
-  "Muad'Dib, Prophet Foretold": {
-    "img": "https://cards.scryfall.io/large/front/3/2/3259dcf4-ed05-4d7e-93ed-d9b17f8e2a8a.jpg?1795003725",
-    "date": "2026-11-30",
-    "colors": [
-      "G",
-      "R",
-      "U"
-    ],
-    "mana_cost": "{G}{U}{R}",
-    "cmc": 3,
-    "type_line": "Legendary Creature — Human Noble Warrior",
-    "color_identity": [
-      "G",
-      "R",
-      "U"
-    ],
-    "power": "3",
-    "toughness": "3"
   },
   "Muck Drubb": {
     "img": "https://cards.scryfall.io/large/front/e/5/e5bda3fc-89e8-44c2-bcfb-d17064bbc391.jpg?1783943155",
@@ -280692,21 +280620,6 @@ var mtgindex =
     "power": "1",
     "toughness": "4"
   },
-  "Padishah Emperor Shaddam IV": {
-    "img": "https://cards.scryfall.io/large/front/5/2/5254fa46-3984-43ac-902b-e0771b3c6e36.jpg?1795004118",
-    "date": "2026-11-30",
-    "colors": [
-      "B"
-    ],
-    "mana_cost": "{5}{B}{B}",
-    "cmc": 7,
-    "type_line": "Legendary Creature — Human Noble",
-    "color_identity": [
-      "B"
-    ],
-    "power": "2",
-    "toughness": "4"
-  },
   "Page, Loose Leaf": {
     "img": "https://cards.scryfall.io/large/front/8/c/8c6fecfd-8241-4cf0-b1eb-19472b99e0ed.jpg?1783903623",
     "date": "2026-04-24",
@@ -283671,21 +283584,6 @@ var mtgindex =
     "color_identity": [
       "G"
     ]
-  },
-  "Paul Atreides, Ducal Heir": {
-    "img": "https://cards.scryfall.io/large/front/3/0/30473f74-454b-4622-9c38-f71dea3b7139.jpg?1795129194",
-    "date": "2026-11-30",
-    "colors": [
-      "W"
-    ],
-    "mana_cost": "{1}{W}",
-    "cmc": 2,
-    "type_line": "Legendary Creature — Human Noble",
-    "color_identity": [
-      "W"
-    ],
-    "power": "1",
-    "toughness": "2"
   },
   "Paupers' Cage": {
     "img": "https://cards.scryfall.io/large/front/3/4/3411c350-a940-4172-b558-f5dc44b4fb33.jpg?1783947038",
@@ -295588,25 +295486,6 @@ var mtgindex =
     ],
     "power": "7",
     "toughness": "7"
-  },
-  "Princess Irulan Corrino": {
-    "img": "https://cards.scryfall.io/large/front/6/3/63d31118-94db-43c0-822e-ec7f84de2cea.jpg?1795003746",
-    "date": "2026-11-30",
-    "colors": [
-      "B",
-      "U",
-      "W"
-    ],
-    "mana_cost": "{1}{W}{U}{B}",
-    "cmc": 4,
-    "type_line": "Legendary Creature — Human Noble Advisor",
-    "color_identity": [
-      "B",
-      "U",
-      "W"
-    ],
-    "power": "3",
-    "toughness": "3"
   },
   "Princess Lucrezia": {
     "img": "https://cards.scryfall.io/large/front/a/1/a1dcf48c-2700-4024-807e-9244e4c649ac.jpg?1783948035",
@@ -317276,21 +317155,6 @@ var mtgindex =
     "color_identity": [
       "W"
     ]
-  },
-  "Reverend Mother Jessica": {
-    "img": "https://cards.scryfall.io/large/front/9/d/9dd5c140-dbde-4d2a-b957-e832f759f073.jpg?1795004445",
-    "date": "2026-11-30",
-    "colors": [
-      "U"
-    ],
-    "mana_cost": "{2}{U}",
-    "cmc": 3,
-    "type_line": "Legendary Creature — Human Noble Advisor",
-    "color_identity": [
-      "U"
-    ],
-    "power": "2",
-    "toughness": "2"
   },
   "Reverent Hoplite": {
     "img": "https://cards.scryfall.io/large/front/5/4/54153b9c-483e-4e5c-a1ab-b1c8a7a657d4.jpg?1783931590",
@@ -345351,21 +345215,6 @@ var mtgindex =
     "color_identity": [
       "W"
     ]
-  },
-  "Shai-Hulud": {
-    "img": "https://cards.scryfall.io/large/front/b/1/b1ad67bd-6f37-434b-b6b4-876b4c238a43.jpg?1795004662",
-    "date": "2026-11-30",
-    "colors": [
-      "G"
-    ],
-    "mana_cost": "{6}{G}{G}{G}",
-    "cmc": 9,
-    "type_line": "Creature — Wurm",
-    "color_identity": [
-      "G"
-    ],
-    "power": "12",
-    "toughness": "12"
   },
   "Shaile, Dean of Radiance": {
     "img": "https://cards.scryfall.io/large/front/c/1/c18ebfe1-f953-4aa3-933e-eee58fc4a0dd.jpg?1783927245",
@@ -386254,7 +386103,7 @@ var mtgindex =
     "toughness": "5"
   },
   "Surveillance Monitor": {
-    "img": "https://cards.scryfall.io/large/front/7/0/703b874d-6739-4063-9891-e9c040dd9618.jpg?1783912905",
+    "img": "https://cards.scryfall.io/large/front/7/0/703b874d-6739-4063-9891-e9c040dd9618.jpg?1795434346",
     "date": "2024-02-09",
     "colors": [
       "U"
@@ -423370,7 +423219,7 @@ var mtgindex =
     "toughness": "3"
   },
   "Undercover Crocodelf": {
-    "img": "https://cards.scryfall.io/large/front/5/b/5bc669c8-6f39-4d52-82d3-a4005d41c8a5.jpg?1783912836",
+    "img": "https://cards.scryfall.io/large/front/5/b/5bc669c8-6f39-4d52-82d3-a4005d41c8a5.jpg?1795434437",
     "date": "2024-02-09",
     "colors": [
       "G",
