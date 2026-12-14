@@ -29,25 +29,6 @@
     "power": "2",
     "toughness": "2"
   },
-  "\"Zekes, Acid Rock Fan\"": {
-    "img": "https://cards.scryfall.io/large/front/7/e/7edeeae9-26d8-4e9f-8647-93a8f8cfd265.jpg?1794862623",
-    "date": "2027-02-05",
-    "colors": [
-      "B",
-      "G",
-      "U"
-    ],
-    "mana_cost": "{1}{B}{G}{U}",
-    "cmc": 4,
-    "type_line": "Legendary Creature — Squid Sorcerer",
-    "color_identity": [
-      "B",
-      "G",
-      "U"
-    ],
-    "power": "?",
-    "toughness": "?"
-  },
   "+2 Mace": {
     "img": "https://cards.scryfall.io/large/front/e/8/e882c9f9-bf30-46b6-bedc-379d2c80e5cb.jpg?1783926539",
     "date": "2021-07-23",
@@ -24352,7 +24333,7 @@
     "toughness": "1"
   },
   "Avacyn, Angel of Hope": {
-    "img": "https://cards.scryfall.io/large/front/7/4/74e5dcec-ef1d-4461-bb23-61d98ff082dd.jpg?1783907976",
+    "img": "https://cards.scryfall.io/large/front/7/4/74e5dcec-ef1d-4461-bb23-61d98ff082dd.jpg?1797034931",
     "date": "2012-04-28",
     "colors": [
       "W"
@@ -39329,7 +39310,7 @@
     "toughness": "1"
   },
   "Blightsteel Colossus": {
-    "img": "https://cards.scryfall.io/large/front/7/9/7928bb14-7631-4830-a756-26d1ea832ba2.jpg?1783941371",
+    "img": "https://cards.scryfall.io/large/front/7/9/7928bb14-7631-4830-a756-26d1ea832ba2.jpg?1796744462",
     "date": "2011-02-04",
     "colors": [],
     "mana_cost": "{12}",
@@ -46336,7 +46317,7 @@
     ]
   },
   "Boseiju, Who Shelters All": {
-    "img": "https://cards.scryfall.io/large/front/0/1/0180d9a8-992c-4d55-8ac4-33a587786993.jpg?1783944274",
+    "img": "https://cards.scryfall.io/large/front/0/1/0180d9a8-992c-4d55-8ac4-33a587786993.jpg?1796776713",
     "date": "2004-10-01",
     "colors": [],
     "mana_cost": "",
@@ -48539,7 +48520,7 @@
     "toughness": "4"
   },
   "Breaking // Entering": {
-    "img": "https://cards.scryfall.io/large/front/6/6/66724f4e-59dd-4c70-b09b-49947320e6d1.jpg?1783940017",
+    "img": "https://cards.scryfall.io/large/front/6/6/66724f4e-59dd-4c70-b09b-49947320e6d1.jpg?1796744503",
     "date": "2013-05-03",
     "colors": [
       "B",
@@ -61649,7 +61630,7 @@
     ]
   },
   "Cerulean Wyvern": {
-    "img": "https://cards.scryfall.io/large/front/5/c/5c599f95-c0dd-4dd8-a8d7-9481df0cf649.jpg?1783947112",
+    "img": "https://cards.scryfall.io/large/front/5/c/5c599f95-c0dd-4dd8-a8d7-9481df0cf649.jpg?1797097020",
     "date": "1996-10-08",
     "colors": [
       "U"
@@ -70647,7 +70628,7 @@
     "toughness": "1"
   },
   "Coastal Breach": {
-    "img": "https://cards.scryfall.io/large/front/b/f/bf8b550a-c86f-4684-a4f6-14e75172324f.jpg?1783937090",
+    "img": "https://cards.scryfall.io/large/front/b/f/bf8b550a-c86f-4684-a4f6-14e75172324f.jpg?1796730400",
     "date": "2016-11-11",
     "colors": [
       "U"
@@ -81364,7 +81345,7 @@
     ]
   },
   "Cruel Entertainment": {
-    "img": "https://cards.scryfall.io/large/front/3/e/3e304424-4a50-43bb-aee0-e9f960583aac.jpg?1783937089",
+    "img": "https://cards.scryfall.io/large/front/3/e/3e304424-4a50-43bb-aee0-e9f960583aac.jpg?1796730377",
     "date": "2016-11-11",
     "colors": [
       "B"
@@ -135172,7 +135153,7 @@
     ]
   },
   "Fight for the Throne": {
-    "img": "https://cards.scryfall.io/large/front/6/d/6da747ef-4d8f-49a2-8682-52ab87e6ad6e.jpg?1783903281",
+    "img": "https://cards.scryfall.io/large/front/6/d/6da747ef-4d8f-49a2-8682-52ab87e6ad6e.jpg?1796744819",
     "date": "2026-06-26",
     "colors": [
       "G"
@@ -181201,7 +181182,7 @@
     "toughness": "2"
   },
   "Hexdrinker": {
-    "img": "https://cards.scryfall.io/large/front/8/9/89f5cc05-5d9d-4709-b3c5-a6249c294acc.jpg?1783933097",
+    "img": "https://cards.scryfall.io/large/front/8/9/89f5cc05-5d9d-4709-b3c5-a6249c294acc.jpg?1796744429",
     "date": "2019-06-14",
     "colors": [
       "G"
@@ -233671,7 +233652,7 @@
     ]
   },
   "M'Baku, Jabari Chieftain": {
-    "img": "https://cards.scryfall.io/large/front/2/e/2e330643-5714-4724-a65c-0873ce9cc5a6.jpg?1783903278",
+    "img": "https://cards.scryfall.io/large/front/2/e/2e330643-5714-4724-a65c-0873ce9cc5a6.jpg?1796744751",
     "date": "2026-06-26",
     "colors": [
       "G"
@@ -238035,7 +238016,7 @@
     "toughness": "2"
   },
   "Manifold Insights": {
-    "img": "https://cards.scryfall.io/large/front/a/e/ae9b2617-4910-4bde-b07f-dff2ac1f19d6.jpg?1783937089",
+    "img": "https://cards.scryfall.io/large/front/a/e/ae9b2617-4910-4bde-b07f-dff2ac1f19d6.jpg?1796730355",
     "date": "2016-11-11",
     "colors": [
       "U"
@@ -301565,7 +301546,7 @@
     "toughness": "3"
   },
   "Queen Mother Ramonda": {
-    "img": "https://cards.scryfall.io/large/front/6/b/6b971f0b-42de-46bc-8e26-51eb5be447ec.jpg?1783903294",
+    "img": "https://cards.scryfall.io/large/front/6/b/6b971f0b-42de-46bc-8e26-51eb5be447ec.jpg?1796744797",
     "date": "2026-06-26",
     "colors": [
       "W"
@@ -370639,7 +370620,7 @@
     "toughness": "4"
   },
   "Spirit of the Hearth": {
-    "img": "https://cards.scryfall.io/large/front/6/6/667cf0b6-1dd9-420a-abf8-f6a698aafea7.jpg?1783942692",
+    "img": "https://cards.scryfall.io/large/front/6/6/667cf0b6-1dd9-420a-abf8-f6a698aafea7.jpg?1796776289",
     "date": "2008-07-25",
     "colors": [
       "W"
@@ -401640,7 +401621,7 @@
     ]
   },
   "The Noble Serpent": {
-    "img": "https://cards.scryfall.io/large/front/a/1/a1510c0a-30d8-48b3-857f-6214f5e0efaf.jpg?1796077248",
+    "img": "https://cards.scryfall.io/large/front/a/1/a1510c0a-30d8-48b3-857f-6214f5e0efaf.jpg?1796855911",
     "date": "2027-02-05",
     "colors": [
       "B",
@@ -417870,7 +417851,7 @@
     "toughness": "4"
   },
   "Trouble in Pairs": {
-    "img": "https://cards.scryfall.io/large/front/0/f/0f61e93f-5f97-4c7d-b3d5-0e05242faeb3.jpg?1783913050",
+    "img": "https://cards.scryfall.io/large/front/0/f/0f61e93f-5f97-4c7d-b3d5-0e05242faeb3.jpg?1796845748",
     "date": "2024-02-09",
     "colors": [
       "W"
@@ -456226,6 +456207,25 @@
     "power": "3",
     "toughness": "3"
   },
+  "Xeketh, Revenist Faithful": {
+    "img": "https://cards.scryfall.io/large/front/7/e/7edeeae9-26d8-4e9f-8647-93a8f8cfd265.jpg?1796855851",
+    "date": "2027-02-05",
+    "colors": [
+      "B",
+      "G",
+      "U"
+    ],
+    "mana_cost": "{1}{B}{G}{U}",
+    "cmc": 4,
+    "type_line": "Legendary Creature — Squid Warlock",
+    "color_identity": [
+      "B",
+      "G",
+      "U"
+    ],
+    "power": "3",
+    "toughness": "3"
+  },
   "Xenagos, God of Revels": {
     "img": "https://cards.scryfall.io/large/front/3/1/3184b138-1109-4195-9d96-4f190164e98b.jpg?1783939521",
     "date": "2014-02-07",
@@ -460013,7 +460013,7 @@
     ]
   },
   "Zilortha, Strength Incarnate": {
-    "img": "https://cards.scryfall.io/large/front/1/c/1c48ddf5-c2da-4fbc-95f2-8a3f2f5737ba.jpg?1783924495",
+    "img": "https://cards.scryfall.io/large/front/1/c/1c48ddf5-c2da-4fbc-95f2-8a3f2f5737ba.jpg?1796581696",
     "date": "2022-01-01",
     "colors": [
       "G",
