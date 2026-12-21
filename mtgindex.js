@@ -39311,7 +39311,7 @@ var mtgindex =
     "toughness": "1"
   },
   "Blightsteel Colossus": {
-    "img": "https://cards.scryfall.io/large/front/7/9/7928bb14-7631-4830-a756-26d1ea832ba2.jpg?1796744462",
+    "img": "https://cards.scryfall.io/large/front/7/9/7928bb14-7631-4830-a756-26d1ea832ba2.jpg?1797747363",
     "date": "2011-02-04",
     "colors": [],
     "mana_cost": "{12}",
@@ -73282,7 +73282,7 @@ var mtgindex =
     "toughness": "2"
   },
   "Compel Brutality": {
-    "img": "https://cards.scryfall.io/large/front/e/8/e8f47203-40a9-4a2c-8440-c0354f894c61.jpg?1791158470",
+    "img": "https://cards.scryfall.io/large/front/e/8/e8f47203-40a9-4a2c-8440-c0354f894c61.jpg?1797783731",
     "date": "2026-10-02",
     "colors": [
       "G"
@@ -91811,7 +91811,7 @@ var mtgindex =
     ]
   },
   "Deceiver Exarch": {
-    "img": "https://cards.scryfall.io/large/front/1/f/1f123ad6-fe84-4fed-9c0f-6b41921e9c26.jpg?1792505848",
+    "img": "https://cards.scryfall.io/large/front/1/f/1f123ad6-fe84-4fed-9c0f-6b41921e9c26.jpg?1797747328",
     "date": "2011-05-13",
     "colors": [
       "U"
@@ -100288,7 +100288,7 @@ var mtgindex =
     "toughness": "2"
   },
   "Displacer Kitten": {
-    "img": "https://cards.scryfall.io/large/front/c/7/c7a401b8-29fb-46ef-a663-427f66724d5c.jpg?1783922795",
+    "img": "https://cards.scryfall.io/large/front/c/7/c7a401b8-29fb-46ef-a663-427f66724d5c.jpg?1797249765",
     "date": "2022-06-10",
     "colors": [
       "U"
@@ -134627,7 +134627,7 @@ var mtgindex =
     ]
   },
   "Field of the Dead": {
-    "img": "https://cards.scryfall.io/large/front/4/7/470ca3f4-29aa-4c4c-8ff2-8cdd70c69943.jpg?1783932937",
+    "img": "https://cards.scryfall.io/large/front/4/7/470ca3f4-29aa-4c4c-8ff2-8cdd70c69943.jpg?1797251270",
     "date": "2019-07-12",
     "colors": [],
     "mana_cost": "",
@@ -138623,7 +138623,7 @@ var mtgindex =
     ]
   },
   "Flametongue Kavu": {
-    "img": "https://cards.scryfall.io/large/front/e/5/e5056bca-bd90-4b50-8630-105558f8ef92.jpg?1792505876",
+    "img": "https://cards.scryfall.io/large/front/e/5/e5056bca-bd90-4b50-8630-105558f8ef92.jpg?1797747334",
     "date": "2001-02-05",
     "colors": [
       "R"
@@ -149106,7 +149106,7 @@ var mtgindex =
     ]
   },
   "Galvanic Blast": {
-    "img": "https://cards.scryfall.io/large/front/f/5/f5881bbc-8600-464d-9dcd-5a7780918d1d.jpg?1792506474",
+    "img": "https://cards.scryfall.io/large/front/f/5/f5881bbc-8600-464d-9dcd-5a7780918d1d.jpg?1797747430",
     "date": "2010-10-01",
     "colors": [
       "R"
@@ -162528,7 +162528,7 @@ var mtgindex =
     ]
   },
   "God Pack Celebration Card": {
-    "img": "https://cards.scryfall.io/large/front/f/9/f9fc7b5e-a4d9-48f1-af5d-ebc6ebc4aa70.jpg?1795982276",
+    "img": "https://cards.scryfall.io/large/front/f/9/f9fc7b5e-a4d9-48f1-af5d-ebc6ebc4aa70.jpg?1797456272",
     "date": "2027-02-05",
     "colors": [],
     "mana_cost": "",
@@ -181183,7 +181183,7 @@ var mtgindex =
     "toughness": "2"
   },
   "Hexdrinker": {
-    "img": "https://cards.scryfall.io/large/front/8/9/89f5cc05-5d9d-4709-b3c5-a6249c294acc.jpg?1796744429",
+    "img": "https://cards.scryfall.io/large/front/8/9/89f5cc05-5d9d-4709-b3c5-a6249c294acc.jpg?1797747314",
     "date": "2019-06-14",
     "colors": [
       "G"
@@ -201364,7 +201364,7 @@ var mtgindex =
     ]
   },
   "Jace, the Mind Sculptor": {
-    "img": "https://cards.scryfall.io/large/front/0/e/0e606072-a3aa-4300-ba90-ec92a721fa76.jpg?1792506267",
+    "img": "https://cards.scryfall.io/large/front/0/e/0e606072-a3aa-4300-ba90-ec92a721fa76.jpg?1797747410",
     "date": "2010-02-05",
     "colors": [
       "U"
@@ -230682,7 +230682,7 @@ var mtgindex =
     ]
   },
   "Lose Focus": {
-    "img": "https://cards.scryfall.io/large/front/9/8/985bdb0c-ce6c-4506-8163-76f3b2fdf5fb.jpg?1792506017",
+    "img": "https://cards.scryfall.io/large/front/9/8/985bdb0c-ce6c-4506-8163-76f3b2fdf5fb.jpg?1797747375",
     "date": "2021-06-18",
     "colors": [
       "U"
@@ -281628,7 +281628,7 @@ var mtgindex =
     ]
   },
   "Panoptic Mirror": {
-    "img": "https://cards.scryfall.io/large/front/5/0/50e945b0-e919-41bb-9bc5-f71ad531e8f1.jpg?1783944420",
+    "img": "https://cards.scryfall.io/large/front/5/0/50e945b0-e919-41bb-9bc5-f71ad531e8f1.jpg?1797246747",
     "date": "2004-02-06",
     "colors": [],
     "mana_cost": "{5}",
@@ -286162,7 +286162,7 @@ var mtgindex =
     ]
   },
   "Phantasmal Image": {
-    "img": "https://cards.scryfall.io/large/front/9/8/98e7bf8f-dba7-4005-8cee-634c9153931d.jpg?1792506383",
+    "img": "https://cards.scryfall.io/large/front/9/8/98e7bf8f-dba7-4005-8cee-634c9153931d.jpg?1797747398",
     "date": "2011-07-15",
     "colors": [
       "U"
@@ -361337,7 +361337,7 @@ var mtgindex =
     "toughness": "1"
   },
   "Sneak Attack": {
-    "img": "https://cards.scryfall.io/large/front/d/0/d07dc95d-82a8-4a58-8ea2-d4513bd7316d.jpg?1792506500",
+    "img": "https://cards.scryfall.io/large/front/d/0/d07dc95d-82a8-4a58-8ea2-d4513bd7316d.jpg?1797747426",
     "date": "1998-10-12",
     "colors": [
       "R"
@@ -378281,7 +378281,7 @@ var mtgindex =
     "color_identity": []
   },
   "Stoneforge Mystic": {
-    "img": "https://cards.scryfall.io/large/front/1/9/19557351-b65f-4b04-b971-66abdc07000a.jpg?1792506403",
+    "img": "https://cards.scryfall.io/large/front/1/9/19557351-b65f-4b04-b971-66abdc07000a.jpg?1797747403",
     "date": "2010-02-05",
     "colors": [
       "W"
@@ -388401,7 +388401,7 @@ var mtgindex =
     ]
   },
   "Sylvan Primordial": {
-    "img": "https://cards.scryfall.io/large/front/0/4/0483c869-38dc-4b0b-82f3-dd08a1ab985f.jpg?1789988913",
+    "img": "https://cards.scryfall.io/large/front/0/4/0483c869-38dc-4b0b-82f3-dd08a1ab985f.jpg?1797249755",
     "date": "2013-02-01",
     "colors": [
       "G"
@@ -390022,7 +390022,7 @@ var mtgindex =
     "toughness": "3"
   },
   "Tainted Pact": {
-    "img": "https://cards.scryfall.io/large/front/c/5/c513f51b-a0db-4c08-8acc-1e91060b93b7.jpg?1783945239",
+    "img": "https://cards.scryfall.io/large/front/c/5/c513f51b-a0db-4c08-8acc-1e91060b93b7.jpg?1797246712",
     "date": "2001-10-01",
     "colors": [
       "B"
